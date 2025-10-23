@@ -66,7 +66,7 @@ class _HomePageWidgetState extends State<HomePageWidget> {
           backgroundColor: FlutterFlowTheme.of(context).success,
           automaticallyImplyLeading: false,
           title: Text(
-            'Expandable Widgets',
+            'Expandable Widget',
             style: FlutterFlowTheme.of(context).headlineMedium.override(
                   font: GoogleFonts.interTight(
                     fontWeight:
